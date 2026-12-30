@@ -2,9 +2,11 @@
 
 Landing page institucional para a Atuar Engenharia, empresa de engenharia civil sediada em Natal, RN. O site apresenta os serviços da empresa, diferenciais, feed do Instagram e localização, com integração direta para solicitação de orçamento via WhatsApp.
 
-Desenvolvido como projeto freelance em HTML, CSS e JavaScript puro — sem framework ou build tool necessário.
+Desenvolvido como projeto freelance em HTML, CSS e JavaScript puro, sem framework nem etapa de build.
 
-> Status: este projeto está arquivado e não está mais em desenvolvimento ativo. Ele foi mantido como uma referência da landing page.
+**[Ver o site no ar](https://lucsemanoel.github.io/atuar-engenharia/)**
+
+> Este projeto está concluído e não está mais em desenvolvimento ativo.
 
 ---
 
@@ -23,11 +25,15 @@ Desenvolvido como projeto freelance em HTML, CSS e JavaScript puro — sem frame
 
 ---
 
-## Preview
+## Screenshots
 
-Você pode visualizar a versão online da landing page aqui:
+| Início | Serviços |
+| --- | --- |
+| ![Início](docs/screenshots/inicio.jpg) | ![Serviços](docs/screenshots/servicos.jpg) |
 
-- https://lucsemanoel.github.io/atuar-engenharia/
+<p align="center">
+  <img src="docs/screenshots/celular.jpg" alt="Início no celular" width="260">
+</p>
 
 ---
 
@@ -51,7 +57,7 @@ Você pode visualizar a versão online da landing page aqui:
 ## Tecnologias
 
 - HTML5
-- CSS3 (folhas de estilo por página)
+- CSS3 (responsivo, sem framework)
 - JavaScript (vanilla)
 - [AOS](https://michalsnik.github.io/aos/) 2.3.4 — animações de scroll
 - [Elfsight](https://elfsight.com/) — embed do Instagram
@@ -60,13 +66,16 @@ Você pode visualizar a versão online da landing page aqui:
 
 ## Como Executar
 
-Nenhuma instalação necessária. Abra o `index.html` diretamente no navegador, ou use o Live Server do VS Code para uma melhor experiência de desenvolvimento:
+Não precisa instalar nada:
 
-1. Instale a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) no VS Code
-2. Clique com o botão direito em `index.html`
-3. Selecione **Open with Live Server**
+```bash
+git clone https://github.com/lucsemanoel/atuar-engenharia.git
+cd atuar-engenharia
+```
 
-> O vídeo de fundo requer o arquivo `assets/video/video_edificio.mp4` presente localmente.
+Abra o `index.html` no navegador ou use a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) do VS Code, que recarrega a página a cada mudança.
+
+O feed do Instagram e as animações vêm da internet, então precisam de conexão.
 
 ---
 
